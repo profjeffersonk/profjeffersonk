@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Olá, seja bem-vindo ao meu GitHub!
 
-<!--
-**profjeffersonk/profjeffersonk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou profissional da área de Dados e este perfil reúne projetos que demonstram minhas habilidades em **Análise de Dados com Python**, além da minha evolução técnica.
 
-Here are some ideas to get you started:
+## 🎯 Objetivo
+Evoluir continuamente na carreira de Dados, desenvolvendo soluções que gerem valor por meio da análise e engenharia de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Formação
+- 🎓 Sistemas de Informação
+- 📊 Ciência de Dados
+- ⚙️ Engenharia de Dados
+- 💼 MBA em Business Intelligence
+
+## 🛠️ Tecnologias
+🐍 Python • 🗄️ SQL • ☁️ AWS • ☁️ Azure • 🧱 Databricks • 🔄 Apache Airflow • 🐧 Linux
+
+🚀 Sinta-se à vontade para explorar meus projetos e acompanhar minha trajetória na área de Dados.
